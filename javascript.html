@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Artigo enciclopédico sobre JavaScript, manipulação do DOM e interatividade na web.">
+    <title>JavaScript — WebPédia</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+    <header class="site-header">
+        <img src="assets/images/logo.svg" alt="Logotipo da WebPédia">
+        <div>
+            <p class="brand-title">WebPédia</p>
+            <p class="brand-subtitle">Enciclopédia livre de desenvolvimento web</p>
+        </div>
+    </header>
+    <div class="bar" aria-hidden="true"></div>
+
+    <div class="layout">
+        <nav class="sidebar" aria-label="Artigos da enciclopédia">
+            <h2>Tecnologias Web</h2>
+            <ul>
+                <li><a href="index.html">HTML5</a></li>
+                <li><a href="css.html">CSS3</a></li>
+                <li><a href="javascript.html" aria-current="page">JavaScript</a></li>
+            </ul>
+        </nav>
+
+        <main id="conteudo-principal" class="article-main">
+            <article>
+                <header>
+                    <h1>JavaScript</h1>
+                    <p class="article-meta">
+                        Última revisão em <time datetime="2026-12-26">26 de dezembro de 2026</time>
+                    </p>
+                </header>
+
+                <section id="visao-geral">
+                    <h2>Visão Geral</h2>
+                    <p>
+                        <strong>JavaScript</strong> é a linguagem de programação executada nativamente nos navegadores
+                        web, responsável por adicionar <strong>interatividade</strong>, dinamismo e comunicação com
+                        servidores às páginas construídas com <a href="index.html">HTML5</a> e estilizadas com
+                        <a href="css.html">CSS3</a>.
+                    </p>
+                </section>
+
+                <section id="dom">
+                    <h2>Manipulação do DOM</h2>
+                    <p>
+                        Ao carregar uma página, o navegador constrói o <strong>DOM</strong> (<em>Document Object Model</em>).
+                        O JavaScript lê e modifica esse modelo para responder a eventos do usuário (cliques, digitação,
+                        envio de formulários) e atualizar atributos de acessibilidade como <code>aria-expanded</code>.
+                    </p>
+                    <pre><code>const botao = document.getElementById('menu-btn');
+botao.addEventListener('click', () => {
+    console.log('Botão clicado!');
+});</code></pre>
+                </section>
+
+                <section id="aplicacoes">
+                    <h2>Aplicações Comuns</h2>
+                    <ul>
+                        <li>Validação dinâmica de formulários no cliente.</li>
+                        <li>Atualização assíncrona de dados via <code>fetch()</code> / APIs REST.</li>
+                        <li>Gráficos, animações e jogos com a tag <code>&lt;canvas&gt;</code>.</li>
+                        <li>Desenvolvimento back-end (ex.: Node.js) e aplicações full-stack.</li>
+                    </ul>
+                </section>
+            </article>
+        </main>
+
+        <aside class="anchors" aria-label="Neste artigo">
+            <h2>Neste Artigo</h2>
+            <ul>
+                <li><a href="#visao-geral">Visão Geral</a></li>
+                <li><a href="#dom">Manipulação do DOM</a></li>
+                <li><a href="#aplicacoes">Aplicações Comuns</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer class="site-footer">
+        <p>WebPédia — Projeto prático de HTML Semântico e Acessibilidade (DIO).</p>
+    </footer>
+</body>
+</html>

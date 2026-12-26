@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Artigo enciclopédico sobre CSS3, folhas de estilo em cascata, layout e responsividade.">
+    <title>CSS3 — WebPédia</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+    <header class="site-header">
+        <img src="assets/images/logo.svg" alt="Logotipo da WebPédia">
+        <div>
+            <p class="brand-title">WebPédia</p>
+            <p class="brand-subtitle">Enciclopédia livre de desenvolvimento web</p>
+        </div>
+    </header>
+    <div class="bar" aria-hidden="true"></div>
+
+    <div class="layout">
+        <nav class="sidebar" aria-label="Artigos da enciclopédia">
+            <h2>Tecnologias Web</h2>
+            <ul>
+                <li><a href="index.html">HTML5</a></li>
+                <li><a href="css.html" aria-current="page">CSS3</a></li>
+                <li><a href="javascript.html">JavaScript</a></li>
+            </ul>
+        </nav>
+
+        <main id="conteudo-principal" class="article-main">
+            <article>
+                <header>
+                    <h1>CSS3</h1>
+                    <p class="article-meta">
+                        Última revisão em <time datetime="2026-12-26">26 de dezembro de 2026</time>
+                    </p>
+                </header>
+
+                <section id="definicao">
+                    <h2>Definição</h2>
+                    <p>
+                        <strong>CSS</strong> (<em>Cascading Style Sheets</em>) é a linguagem de estilo usada para
+                        descrever a apresentação visual de documentos escritos em <a href="index.html">HTML5</a>.
+                        Com CSS controlamos cores, tipografia, espaçamentos, bordas, sombras e layouts responsivos.
+                    </p>
+                </section>
+
+                <section id="layouts">
+                    <h2>Layouts Modernos</h2>
+                    <table>
+                        <caption>Comparativo entre técnicas de layout CSS</caption>
+                        <thead>
+                            <tr>
+                                <th>Recurso</th>
+                                <th>Dimensões</th>
+                                <th>Caso de uso típico</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Flexbox</td>
+                                <td>Unidimensional (linha ou coluna)</td>
+                                <td>Menus de navegação, barras de ferramentas e alinhamento de itens.</td>
+                            </tr>
+                            <tr>
+                                <td>CSS Grid</td>
+                                <td>Bidimensional (linhas e colunas)</td>
+                                <td>Estruturas completas de página, como este layout de três colunas.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section id="boas-praticas">
+                    <h2>Boas Práticas</h2>
+                    <ul>
+                        <li>Separar estilos em arquivos <code>.css</code> externos reutilizáveis.</li>
+                        <li>Garantir bom <strong>contraste de cores</strong> entre texto e fundo para acessibilidade.</li>
+                        <li>Utilizar <em>media queries</em> para adaptar o layout a telas menores.</li>
+                    </ul>
+                </section>
+            </article>
+        </main>
+
+        <aside class="anchors" aria-label="Neste artigo">
+            <h2>Neste Artigo</h2>
+            <ul>
+                <li><a href="#definicao">Definição</a></li>
+                <li><a href="#layouts">Layouts Modernos</a></li>
+                <li><a href="#boas-praticas">Boas Práticas</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer class="site-footer">
+        <p>WebPédia — Projeto prático de HTML Semântico e Acessibilidade (DIO).</p>
+    </footer>
+</body>
+</html>

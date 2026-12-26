@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="180" viewBox="0 0 680 180">
+  <rect width="680" height="180" rx="10" fill="#f4f9fa"/>
+  <rect x="40" y="34" width="170" height="112" rx="10" fill="#0d4f5c"/>
+  <text x="125" y="84" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#ffffff">HTML</text>
+  <text x="125" y="114" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#b2dfdb">Estrutura e Semântica</text>
+
+  <text x="232" y="98" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#54595d">+</text>
+
+  <rect x="255" y="34" width="170" height="112" rx="10" fill="#1565c0"/>
+  <text x="340" y="84" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#ffffff">CSS</text>
+  <text x="340" y="114" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#bbdefb">Estilo e Layout</text>
+
+  <text x="447" y="98" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#54595d">+</text>
+
+  <rect x="470" y="34" width="170" height="112" rx="10" fill="#2e7d32"/>
+  <text x="555" y="84" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#ffffff">JavaScript</text>
+  <text x="555" y="114" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#c8e6c9">Interatividade</text>
+</svg>
